@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vidhyadharan S | IT Student Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- decorative grid background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">VS<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / TERMINAL ===== -->
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">// undergraduate — information technology</p>
+        <h1 class="hero-name">Vidhyadharan S</h1>
+        <p class="hero-role">Aspiring Software &amp; IT Professional</p>
+        <p class="hero-desc">BSc Information Technology student at The American College, curious about
+          building clean, functional software and understanding how systems work under the hood.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a href="#education" class="btn btn-ghost">View journey</a>
+        </div>
+      </div>
+
+      <div class="terminal" id="terminal">
+        <div class="terminal-bar">
+          <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+          <span class="terminal-title">vidhyadharan@portfolio: ~</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="output" id="typedOutput"></p>
+          <p class="cursor-line"><span class="prompt">$</span> <span class="blink-cursor">&#9608;</span></p>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="section-label">01 — About</p>
+      <h2 class="section-title">A little about me</h2>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <p>
+            I'm <strong>Vidhyadharan S</strong>, currently pursuing my
+            <strong>BSc in Information Technology</strong> at
+            <strong>The American College</strong>. I enjoy learning how software is designed,
+            built and put together — from the logic behind a program to the interface a
+            user finally sees. This portfolio is a small, growing space where I document
+            my academic background and the skills I'm building along the way.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Quick Info</h3>
+          <ul class="info-list">
+            <li><span class="info-key">Full Name</span><span class="info-val">Vidhyadharan S</span></li>
+            <li><span class="info-key">Date of Birth</span><span class="info-val">04 / 12 / 2006</span></li>
+            <li><span class="info-key">Age</span><span class="info-val">20 years</span></li>
+            <li><span class="info-key">Currently Studying</span><span class="info-val">B.Sc Information Technology</span></li>
+            <li><span class="info-key">College</span><span class="info-val">The American College</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section section-alt" id="education">
+    <div class="section-inner">
+      <p class="section-label">02 — Education</p>
+      <h2 class="section-title">Academic journey</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <p class="timeline-stage">Currently Pursuing</p>
+            <h3>B.Sc Information Technology</h3>
+            <p class="timeline-school">The American College</p>
+            <p class="timeline-desc">Undergraduate degree focused on programming, systems and
+              information technology fundamentals.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <p class="timeline-stage">Higher Secondary (HSC)</p>
+            <h3>CEOA Matriculation School</h3>
+            <div class="score-row">
+              <div class="score-bar-track"><div class="score-bar-fill" data-score="55"></div></div>
+              <span class="score-value">55%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <p class="timeline-stage">Secondary (SSLC)</p>
+            <h3>St'Marys Matriculation School</h3>
+            <div class="score-row">
+              <div class="score-bar-track"><div class="score-bar-fill" data-score="79"></div></div>
+              <span class="score-value">79%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <p class="section-label">03 — Skills</p>
+      <h2 class="section-title">What I'm building on</h2>
+      <p class="section-sub">A foundation I'm actively growing as an IT undergraduate.</p>
+
+      <div class="skills-grid" id="skillsGrid">
+        <div class="skill-card">
+          <span class="skill-icon">&lt;/&gt;</span>
+          <h4>Web Development</h4>
+          <p>HTML, CSS &amp; JavaScript fundamentals</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">{ }</span>
+          <h4>Programming</h4>
+          <p>Problem solving with core programming concepts</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">DB</span>
+          <h4>Databases</h4>
+          <p>Fundamentals of data storage &amp; management</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">IT</span>
+          <h4>IT Systems</h4>
+          <p>Networking &amp; computer systems basics</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">::</span>
+          <h4>Logical Thinking</h4>
+          <p>Structured, analytical approach to problems</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">↻</span>
+          <h4>Always Learning</h4>
+          <p>Exploring new tools &amp; technologies</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section-alt" id="projects">
+    <div class="section-inner">
+      <p class="section-label">04 — Projects</p>
+      <h2 class="section-title">Work in progress</h2>
+      <p class="section-sub">Project showcase coming soon — this space is ready for what I build next.</p>
+
+      <div class="projects-grid">
+        <div class="project-card placeholder-card">
+          <div class="placeholder-icon">+</div>
+          <h4>Add your first project</h4>
+          <p>Replace this card with a real project: title, short description, tech used, and a link.</p>
+        </div>
+        <div class="project-card placeholder-card">
+          <div class="placeholder-icon">+</div>
+          <h4>Add another project</h4>
+          <p>Duplicate this card in index.html for every new project you complete.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="section-inner">
+      <p class="section-label">05 — Contact</p>
+      <h2 class="section-title">Let's connect</h2>
+      <p class="section-sub">Have an opportunity, a project idea, or just want to say hi? Reach out.</p>
+
+      <div class="contact-wrap">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">your.email@example.com</span>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-label">Phone</span>0
+            <span class="contact-value">+91 00000 00000</span>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Tamil Nadu, India</span>
+          </div>
+          <p class="contact-note">Update the details above with your real email, phone number
+            and social links in <code>index.html</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Vidhyadharan S. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
